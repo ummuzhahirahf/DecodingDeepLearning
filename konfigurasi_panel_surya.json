@@ -1,0 +1,28 @@
+{
+  "jenis_model": "model_utama_workshop_bukan_model_kartu",
+  "input_shape": [
+    64,
+    64,
+    1
+  ],
+  "mode_warna": "grayscale",
+  "resize": "PIL.Image.resize; resampling default seperti notebook",
+  "normalisasi": "float32 / 255.0",
+  "kelas": {
+    "0": "Sehat",
+    "1": "Cacat"
+  },
+  "kolom_skor_cacat": 1,
+  "aturan_keputusan": "skor_cacat >= ambang",
+  "ambang": 0.5,
+  "seed_model_utama": 42,
+  "split_random_state": 42,
+  "evaluasi": "validasi workshop; bukan test akhir independen",
+  "python": "3.13.18",
+  "tensorflow": "2.21.0",
+  "numpy": "2.4.6",
+  "pillow": "11.3.0",
+  "data": "ELPV; Buerhop-Lutz dkk. (2018), Deitsch dkk. (2019)",
+  "lisensi_data": "CC BY-NC-SA 4.0",
+  "tujuan": "edukasi; bukan inspeksi operasional"
+}
